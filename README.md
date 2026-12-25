@@ -22,6 +22,14 @@ Built with Rust and powered by WebAssembly in your browser.
 [Official Website](https://uraris-studio.com/) | [Web Preview Information](https://uraris-studio.com/web-preview/) | [X / Twitter](https://x.com/URARIS_STUDIO)
 
 ---
+## Screenshot
+
+![URARIS STUDIO Web Preview v0.1.0](uraris-studio-web-preview-en.png)
+
+*Layer-based image editing directly in your browser.*
+
+---
+
 
 ## Current Web Preview Features
 
